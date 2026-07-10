@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MainCrafts Landing Page</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">MainCrafts</div>
+
+      <button class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+
+        <li class="dropdown">
+          <a href="#" id="servicesBtn">Services <i class="fa-solid fa-angle-down"></i></a>
+
+          <ul class="dropdown-menu" id="dropdownMenu">
+            <li><a href="#web">Web Development</a></li>
+            <li><a href="#app">App Development</a></li>
+            <li><a href="#uiux">UI/UX Design</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Build Smarter with MainCrafts</h1>
+      <p>Create modern, responsive and beautiful websites for your startup, portfolio or product launch.</p>
+      <a href="#features" class="btn">Get Started</a>
+    </div>
+  </section>
+
+
+  <section id="web" class="service-section">
+    <h2>Web Development</h2>
+    <p>We build responsive and modern websites.</p>
+  </section>
+  
+  <section id="app" class="service-section">
+    <h2>App Development</h2>
+    <p>We create user-friendly mobile applications.</p>
+  </section>
+  
+  <section id="uiux" class="service-section">
+    <h2>UI/UX Design</h2>
+    <p>We design clean and attractive user interfaces.</p>
+  </section> 
+  <section class="features" id="features">
+    <h2>Our Features</h2>
+
+    <div class="feature-container">
+      <div class="feature-card">
+        <i class="fa-solid fa-bolt"></i>
+        <h3>Fast</h3>
+        <p>Optimized design for smooth and fast user experience.</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-mobile-screen"></i>
+        <h3>Responsive</h3>
+        <p>Looks perfect on desktop, tablet and mobile devices.</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-cloud"></i>
+        <h3>Scalable</h3>
+        <p>Easy to expand and customize as your business grows.</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Secure</h3>
+        <p>Clean and reliable structure for better web performance.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <p>Copyright © 2025 MainCrafts. All rights reserved.</p>
+
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+      <a href="#">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
